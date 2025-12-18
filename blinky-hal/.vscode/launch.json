@@ -1,6 +1,7 @@
 {
   "version": "0.2.0",
   "configurations": [
+
     {
       "name": "ESP32JTAG Debug",
       "cwd": "${workspaceFolder}",
@@ -8,6 +9,7 @@
       "request": "launch",
       "type": "cortex-debug",
       "servertype": "external",
+      //"gdbTarget": "192.168.2.42:4242",
       "gdbTarget": "192.168.4.1:4242",
       "device": "STM32F103C8",   
       //"showDevDebugOutput": "raw",
